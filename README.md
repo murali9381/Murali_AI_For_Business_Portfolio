@@ -22,5 +22,5 @@ Project 5 – Chapter 8: Dimensionality Reduction<br>
 Project 6 – Chapter 10: Artificial Neural Networks<br>
 Project 7 – Chapter 16: Natural Language Processing<br>
 Link to Project Notebooks<br>
-Google Drive Portfolio: [Add Public Google Drive Link Here]<br>
+Google Drive Portfolio: https://drive.google.com/drive/folders/1hNS60tz8m7HIQZG_nyaYaRMywQb0UzpU?usp=drive_link<br>
 
